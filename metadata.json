@@ -1,0 +1,6 @@
+{
+  "name": "DexScout",
+  "description": "AI-powered software outsourcing lead discovery, bid scoring, proposal studio, and outreach pipeline command center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
